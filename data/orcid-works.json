@@ -1,6 +1,6 @@
 {
   "orcidId": "0000-0003-4828-4738",
-  "updatedAt": "2026-11-09T16:11:08.555Z",
+  "updatedAt": "2026-11-16T15:39:34.628Z",
   "works": [
     {
       "sourceId": "doi:10.1016/j.kintcr.2026.100159",
@@ -40,6 +40,22 @@
       "year": 2026,
       "journal": "Separations",
       "link": "https://doi.org/10.3390/separations13050134",
+      "type": "journal-article"
+    },
+    {
+      "sourceId": "doi:10.3390/targets4040038",
+      "title": "Mass Spectrometry-Based Diagnosis and Typing of Amyloidosis: Analytical Workflows, Interpretation and Clinical Implementation",
+      "year": 2026,
+      "journal": "Targets",
+      "link": "https://doi.org/10.3390/targets4040038",
+      "type": "journal-article"
+    },
+    {
+      "sourceId": "doi:10.3390/targets4040038",
+      "title": "Mass Spectrometry-Based Diagnosis and Typing of Amyloidosis: Analytical Workflows, Interpretation and Clinical Implementation",
+      "year": 2026,
+      "journal": "Targets",
+      "link": "https://www.mdpi.com/2813-3137/4/4/38",
       "type": "journal-article"
     },
     {
